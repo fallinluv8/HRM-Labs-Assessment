@@ -1,0 +1,66 @@
+<section class="card">
+  <h2>Add Employee</h2>
+
+  <form id="employeeForm" novalidate>
+    <div class="grid">
+      <label>
+        ID
+        <input
+          type="number"
+          id="empId"
+          name="id"
+          inputmode="numeric"
+          min="1"
+          required
+          placeholder="e.g. 101"
+        />
+      </label>
+
+      <label>
+        Name
+        <input
+          type="text"
+          id="empName"
+          name="name"
+          required
+          placeholder="e.g. Nguyen Van A"
+        />
+      </label>
+
+      <label>
+        Department
+        <input
+          type="text"
+          id="empDept"
+          name="department"
+          required
+          placeholder="e.g. IT / HR / Finance"
+        />
+      </label>
+
+      <label>
+        Leave Balance
+        <input
+          type="number"
+          id="empLeave"
+          name="leaveBalance"
+          inputmode="numeric"
+          min="0"
+          step="1"
+          value="0"
+          required
+          placeholder="e.g. 5"
+        />
+      </label>
+    </div>
+
+    <!-- đổi inline-style -> class -->
+    <div class="form__actions">
+      <button type="submit" class="btn btn--primary">Create</button>
+      <button type="reset" class="btn btn--outline">Reset</button>
+    </div>
+
+    <!-- dùng aria-live để thông báo lỗi mượt hơn -->
+    <p id="empFormError" class="form-error" aria-live="polite"></p>
+  </form>
+</section>

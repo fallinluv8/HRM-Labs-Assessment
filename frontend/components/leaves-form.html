@@ -1,0 +1,41 @@
+<section class="card">
+  <h2>Create Leave Request</h2>
+
+  <form id="leaveForm" novalidate>
+    <label>
+      Employee
+      <select id="leaveEmpId" name="employeeId" required>
+        <option value="" disabled selected>-- Loading... --</option>
+      </select>
+    </label>
+
+    <div class="grid">
+      <label>
+        Start Date
+        <input type="date" id="leaveStartDate" name="startDate" required />
+      </label>
+
+      <label>
+        End Date
+        <input type="date" id="leaveEndDate" name="endDate" required />
+      </label>
+    </div>
+
+    <label>
+      Reason
+      <textarea
+        id="leaveReason"
+        name="reason"
+        rows="4"
+        required
+        placeholder="Nêu lý do xin nghỉ..."
+      ></textarea>
+    </label>
+
+    <div class="form__actions">
+      <button type="submit" class="btn btn--primary">Send</button>
+    </div>
+
+    <p id="leaveFormError" class="form-error" aria-live="polite"></p>
+  </form>
+</section>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HRM Labs</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <button
+        id="sidebarTrigger"
+        class="sidebar-trigger"
+        aria-label="Toggle sidebar"
+        aria-controls="sidebarMenu"
+        aria-expanded="false"
+        type="button"
+      >
+        <img src="./assets/icons/menu.svg" alt="" width="22" height="22" />
+      </button>
+      <strong style="margin-left: 8px">HRM Labs</strong>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" data-include="./components/sidebar.html"></aside>
+      <main id="app" role="main" tabindex="-1" class="content"></main>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

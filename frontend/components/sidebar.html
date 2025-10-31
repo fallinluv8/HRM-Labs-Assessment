@@ -1,0 +1,42 @@
+<!-- Sidebar Menu -->
+<nav
+  id="sidebarMenu"
+  class="sidebar__menu"
+  role="navigation"
+  aria-label="Main menu"
+>
+  <a href="#/dashboard" data-nav class="sidebar__link">Dashboard</a>
+
+  <!-- GROUP: Employees -->
+  <div class="sidebar__group">
+    <button type="button" class="sidebar__group-toggle" aria-expanded="false">
+      <span>Employees</span>
+    </button>
+
+    <div class="sidebar__submenu" role="group">
+      <a href="#/employees/add" data-nav class="sidebar__sublink"
+        >Add Employee</a
+      >
+      <a href="#/employees/list" data-nav class="sidebar__sublink"
+        >Employees List</a
+      >
+    </div>
+  </div>
+
+  <!-- GROUP: Leave -->
+  <div class="sidebar__group">
+    <button type="button" class="sidebar__group-toggle" aria-expanded="false">
+      <span>Leave</span>
+    </button>
+
+    <div class="sidebar__submenu" role="group">
+      <a href="#/leaves/add" data-nav class="sidebar__sublink">New Leave</a>
+      <a href="#/leaves/list" data-nav class="sidebar__sublink">Leaves List</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Sidebar Footer -->
+<div class="sidebar__footer">
+  <small>Demo - v1.0</small>
+</div>

@@ -1,0 +1,87 @@
+/* styles/notify.css */
+.notify-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 9999;
+}
+
+.notify {
+  background: #fff;
+  border-left: 4px solid;
+  padding: 12px 16px;
+  min-width: 240px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-weight: 500;
+  font-size: 14px;
+  animation: slideIn 0.3s ease;
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.notify.hide {
+  opacity: 0;
+  transform: translateX(50px);
+}
+
+.notify--success {
+  border-color: #27ae60;
+  color: #27ae60;
+}
+
+.notify--error {
+  border-color: #e74c3c;
+  color: #e74c3c;
+}
+
+.notify--warning {
+  border-color: #f39c12;
+  color: #f39c12;
+}
+
+.notify--info {
+  border-color: #3498db;
+  color: #3498db;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Confirm dialog */
+.cfm__overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: grid;
+  place-items: center;
+  z-index: 999;
+}
+.cfm__box {
+  width: min(92vw, 420px);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+.cfm__msg {
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+.cfm__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

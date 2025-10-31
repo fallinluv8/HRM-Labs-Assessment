@@ -1,0 +1,51 @@
+<section class="card">
+  <h2>Employees List</h2>
+
+  <div class="table__tools">
+    <input type="number" id="searchId" placeholder="Search ID..." min="1" />
+    <button id="btnSearch" class="btn btn--primary">Search</button>
+    <button id="btnRefresh" class="btn btn--outline">Refresh</button>
+  </div>
+
+  <!-- list -->
+  <div class="table__wrapper">
+    <table class="table" id="employeesTable">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Department</th>
+          <th>Leave Balance</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Hàng mẫu minh họa -->
+        <tr>
+          <td>1</td>
+          <td>Nguyen Van A</td>
+          <td>IT</td>
+          <td>5</td>
+          <td>
+            <button class="btn btn--small btn--danger">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Tran Thi B</td>
+          <td>HR</td>
+          <td>4</td>
+          <td>
+            <button class="btn btn--small btn--danger">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="pagination" id="pagination">
+    <button class="btn btn--small btn--outline" id="prevPage">Pre</button>
+    <span id="pageInfo">Page 1 / 1</span>
+    <button class="btn btn--small btn--outline" id="nextPage">After</button>
+  </div>
+</section>

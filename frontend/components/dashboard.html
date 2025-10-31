@@ -1,0 +1,94 @@
+<style>
+  .dashboard-hero {
+    position: relative;
+    width: 100%;
+
+    padding: 40px 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: linear-gradient(180deg, #e4dfdf 0%, #87c4de 100%);
+  }
+
+  .dashboard-hero h2 {
+    font-size: 36px;
+    color: #222;
+    text-align: center;
+    margin: 0 0 32px;
+  }
+
+  .story-list {
+    margin-top: 24px;
+    display: grid;
+    gap: 28px;
+    max-width: 800px;
+    width: 100%;
+  }
+
+  .story-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .story-item p {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.7;
+    color: #3c4043;
+    text-align: left;
+  }
+
+  .story-item p b {
+    color: #000;
+  }
+
+  @media (max-width: 600px) {
+    .dashboard-hero h2 {
+      font-size: 30px;
+    }
+    .story-item {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+    }
+    .story-item p {
+      font-size: 18px;
+      text-align: center;
+    }
+  }
+</style>
+
+<section class="dashboard-hero">
+  <h2>Our Story</h2>
+
+  <div class="story-list">
+    <div class="story-item">
+      <p>
+        <b>Since its founding in 2015</b>, HRMLabs has identified the
+        difficulties experienced by most companies in terms of human resource
+        management, including in terms of payroll.
+      </p>
+    </div>
+
+    <div class="story-item">
+      <p>
+        <b>With years of experience</b> in the industry, HRMLabs has a deep
+        understanding of government regulations and finds the best solutions to
+        simplify business activities, especially human resource management.
+      </p>
+    </div>
+
+    <div class="story-item">
+      <p>
+        <b>HRMLabs automates most of the business processes</b> in order to
+        increase productivity and help companies to focus more on their business
+        growth.
+      </p>
+    </div>
+  </div>
+</section>

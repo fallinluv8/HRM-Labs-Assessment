@@ -1,0 +1,36 @@
+<section class="card">
+  <h2>Leave Requests List</h2>
+
+  <div class="table__tools">
+    <button id="btnRefreshLeaves" class="btn btn--outline">Refresh</button>
+  </div>
+
+  <div class="table__wrapper">
+    <table class="table" id="leavesTable">
+      <thead>
+        <tr>
+          <th>No.</th>
+          <th>Employee Name</th>
+          <th>Start Date</th>
+          <th>End Date</th>
+          <th>Reason</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td colspan="7" class="muted">Loading...</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="pagination" id="leavePagination">
+    <button class="btn btn--small btn--outline" id="leavePrevPage">Pre</button>
+    <span id="leavePageInfo">Page 1 / 1</span>
+    <button class="btn btn--small btn--outline" id="leaveNextPage">
+      After
+    </button>
+  </div>
+</section>
